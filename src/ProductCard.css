@@ -1,0 +1,90 @@
+.card {
+  background: #fff;
+  border-radius: 1em;
+  box-shadow: 0 2px 7px 0 #0002;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6em;
+  transition: box-shadow 0.2s, background 0.3s;
+}
+.card img {
+  width: 100%;
+  height: 140px;
+  border-radius: 0.6em;
+  object-fit: cover;
+  background: #ecf0f6;
+}
+.card h4 {
+  margin: 0.2em 0 0.1em;
+  font-size: 1.1em;
+}
+.card .category {
+  font-size: 0.95em;
+  color: #537ab7;
+}
+.card .desc {
+  font-size: 0.92em;
+  margin-bottom: 0.2em;
+}
+.card .rating {
+  font-size: 1em;
+  color: #efb300;
+}
+.card .price {
+  font-size: 1.15em;
+  font-weight: bold;
+  color: #333;
+}
+.card .actions {
+  display: flex;
+  align-items: center;
+  gap: 0.5em;
+}
+.card .qty-controls button,
+.card button {
+  background: #3e56a9;
+  color: #fff;
+  border: none;
+  border-radius: 0.4em;
+  padding: 0.25em 0.7em;
+  margin: 0 2px;
+  cursor: pointer;
+  font-size: 1em;
+  transition: background 0.2s;
+}
+.card button.wish-active {
+  background: #eb2c62;
+  color: #fff;
+}
+.card .qty-controls span {
+  margin: 0 0.5em;
+}
+.card details {
+  background: #f8faff;
+  border-radius: 0.39em;
+  margin-top: 0.6em;
+  padding: 0.3em 0.62em;
+  font-size: 0.96em;
+}
+.no-products {
+  font-size: 1.17em;
+  margin: 1em 0;
+  color: #cc2031;
+}
+
+/* Dark mode support, if added dynamically */
+.app.dark .card {
+  background: #222b38;
+  color: #fff;
+  box-shadow: 0 2px 14px 0 #0007;
+}
+.app.dark .card .price {
+  color: #ffc949;
+}
+.app.dark .card .category {
+  color: #92b9fc;
+}
+.app.dark .card details {
+  background: #212f49;
+}

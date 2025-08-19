@@ -1,0 +1,63 @@
+.landing-page {
+  position: relative;
+  height: 90vh;
+  background: linear-gradient(rgba(30, 40, 69, 0.6), rgba(30, 40, 69, 0.6)),
+    url("https://images.unsplash.com/photo-1495121605193-b116b5b9c23f?auto=format&fit=crop&w=1350&q=80") no-repeat center center/cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #f0f0f5;
+  text-align: center;
+  padding: 0 1.5rem;
+}
+
+.landing-page .overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(30, 40, 69, 0.65);
+  z-index: 1;
+}
+
+.content-wrapper {
+  position: relative;
+  z-index: 2;
+  max-width: 600px;
+}
+
+.content-wrapper h1 {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+}
+
+.content-wrapper p {
+  font-size: 1.25rem;
+  margin-bottom: 2rem;
+  line-height: 1.5;
+}
+
+.btn-shop {
+  background-color: #3e56a9;
+  padding: 0.8em 2.2em;
+  border-radius: 2em;
+  border: none;
+  font-size: 1.17rem;
+  color: #fff;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  font-weight: 600;
+}
+
+.btn-shop:hover {
+  background-color: #2b3a87;
+}
+
+@media (max-width: 480px) {
+  .content-wrapper h1 {
+    font-size: 2rem;
+  }
+  .content-wrapper p {
+    font-size: 1rem;
+  }
+}
